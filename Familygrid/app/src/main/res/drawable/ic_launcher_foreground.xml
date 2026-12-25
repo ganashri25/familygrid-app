@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-left: Soft Lavender -->
+    <path
+        android:fillColor="#B8A1D9"
+        android:pathData="M34,34h18v18h-18z" />
+    <!-- Top-right: Coral Peach -->
+    <path
+        android:fillColor="#F28C7B"
+        android:pathData="M56,34h18v18h-18z" />
+    <!-- Bottom-left: Sage Green -->
+    <path
+        android:fillColor="#A8C3A0"
+        android:pathData="M34,56h18v18h-18z" />
+    <!-- Bottom-right: Cream White -->
+    <path
+        android:fillColor="#FFF8F0"
+        android:pathData="M56,56h18v18h-18z" />
+</vector>
